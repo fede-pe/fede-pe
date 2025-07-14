@@ -3,7 +3,7 @@ layout: default
 title: "Federico P. de Isidro Gómez"
 ---
 
-I am Fede, a scientist dedicated to applying engineering solutions to the fields of biology and health. My particular interests lie in image processing, data analysis, and tackling challenging problems in general. My expertise is focused on structural biology, where I have extensive experience in algorithm development for cryo-electron microscopy, culminating in a PhD in cryo-electron tomography from the Spanish National Center for Biotechnology (CNB-CSIC). Currently, I am a postdoctoral researcher based in Cambridge at Astex Pharmaceuticals, where I am pushing the detectability limits of cryo-electron microscopy.
+Helo! I am Fede, a scientist dedicated to applying engineering solutions to the fields of biology and health. My particular interests lie in image processing, data analysis, and tackling challenging problems in general. My expertise is focused on structural biology, where I have extensive experience in algorithm development for cryo-electron microscopy, culminating in a PhD in cryo-electron tomography from the Spanish National Center for Biotechnology (CNB-CSIC). Currently, I am a postdoctoral researcher based in Cambridge at Astex Pharmaceuticals, where I am pushing the detectability limits of cryo-electron microscopy.
 
 I am eager to apply my knowledge to new problems in structural biology and explore other techniques that can benefit from improved data processing. I am passionate about collaborating with other scientists from any field to address interesting problems for the community.
 
@@ -12,6 +12,7 @@ I am eager to apply my knowledge to new problems in structural biology and explo
 **Astex Pharmaceuticals**  
 - **Postdoctoral Researcher**  
   Cambridge | Apr. 2024 – Present
+  Project: "Improving the quality of global and ligand-centric features in cryo-EM maps"
 
 **National Center for Biotechnology (CNB-CSIC)**  
 - **PhD Candidate**  
@@ -82,6 +83,8 @@ Academic exchange
 2. C.O.S. Sorzano, A. Jiménez-Moreno, E. Ramírez-Aportela, J. Krieger, J. Filipovic, P. Conesa, Y.C. Fonseca, J. Jiménez-de la Morena, D. Strelak, E. Fernández-Giménez, **F. de Isidro**, D. Herreros, D. Marchán, J.L. Vilas, R. Marabini, J.M. Carazo. Why is a single execution of a single algorithm not enough in CryoEM? Microscopy at the Frontiers of Science (2021).
 3. J. Jiménez de la Morena, P. Conesa, Y.C. Fonseca, **F.P. de Isidro-Gómez**, D. Herreros, E. Fernández-Giménez, A. Cuervo, P. Losana, J.M. Carazo, C.O.S. Sorzano, J.L. Vilas. ScipionTomo: a standard framework for cryoelectron tomography image processing. 9th Electron Tomography Congress (2022).
 4. **F.P. de Isidro-Gómez**, J.L. Vilas, J.M. Carazo, and C.O.S. Sorzano. Automatic detection of alignment errors in cryo-electron tomographic reconstructions. MFS2023, at International Iberian Nanotechnology Laboratory (2023).
+5. **F.P. de Isidro-Gómez**, C.O.S. Sorzano, J.M. Carazo, and M. Saur. Assessment of ligand elucidation in cryo-EM reconstructions. Gordon Research Seminar (GRS) on Three Dimensional Electron Microscopy: Overcoming Technical Challenges in 3DEM to Tackle Complex Biological Problems (2025).
+6. **F.P. de Isidro-Gómez**, C.O.S. Sorzano, J.M. Carazo, and M. Saur. Assessment of ligand elucidation in cryo-EM reconstructions. Gordon Research Conference (GRC) on Three Dimensional Electron Microscopy: Expanding Frontiers of Cryo-EM Technologies (2025).
 
 
 ### Teaching
