@@ -1,2 +1,2 @@
 ##  Be curious. Discover. Explore!
-[My academic record](https://fede-pe.github.io/fede-pe/)
+[My scientific journey!](https://fede-pe.github.io/fede-pe/)
