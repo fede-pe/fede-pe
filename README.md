@@ -1,2 +1,2 @@
-##  Research. Discover. Explore!
-[Advancing knowledge through curiosity and innovation.](https://fede-pe.github.io/fede-pe/)
+##  Be curious. Discover. Explore!
+[My academic record](https://fede-pe.github.io/fede-pe/)
