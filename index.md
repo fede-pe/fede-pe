@@ -14,9 +14,13 @@ I am eager to apply my knowledge to new problems in structural biology and explo
   Cambridge | Apr. 2024 – Present
   Project: "Improving the quality of global and ligand-centric features in cryo-EM maps"
 
-**National Center for Biotechnology (CNB-CSIC)**  
+**National Center for Biotechnology (CNB-CSIC)**
+- **Collaborator**  
+  Madrid | Apr. 2024 – Present  
+  Project: "Improving the quality of global and ligand-centric features in cryo-EM maps"
+
 - **PhD Candidate**  
-  Madrid | Oct. 2020 – Present  
+  Madrid | Oct. 2020 – Feb 2026  
   PhD Thesis: "Validation Methods in Cryo-Electron Tomography"
 
 - **Assistant Research Scientist**  
@@ -85,6 +89,7 @@ Academic exchange
 4. **F.P. de Isidro-Gómez**, J.L. Vilas, J.M. Carazo, and C.O.S. Sorzano. Automatic detection of alignment errors in cryo-electron tomographic reconstructions. MFS2023, at International Iberian Nanotechnology Laboratory (2023).
 5. **F.P. de Isidro-Gómez**, C.O.S. Sorzano, J.M. Carazo, and M. Saur. Assessment of ligand elucidation in cryo-EM reconstructions. Gordon Research Seminar (GRS) on Three Dimensional Electron Microscopy: Overcoming Technical Challenges in 3DEM to Tackle Complex Biological Problems (2025).
 6. **F.P. de Isidro-Gómez**, C.O.S. Sorzano, J.M. Carazo, and M. Saur. Assessment of ligand elucidation in cryo-EM reconstructions. Gordon Research Conference (GRC) on Three Dimensional Electron Microscopy: Expanding Frontiers of Cryo-EM Technologies (2025).
+6. **F.P. de Isidro-Gómez**, C.O.S. Sorzano, J.M. Carazo, and M. Saur. Improving Ligand Elucidation in cryo-EM reconstructions. 6th International Conference on Three-Dimensional Cryo-EM Image Analysis (2025).
 
 
 ### Teaching
