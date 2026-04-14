@@ -11,7 +11,7 @@ I am eager to apply my knowledge to new problems in structural biology and explo
 ### Experience
 **Astex Pharmaceuticals**  
 - **Postdoctoral Researcher**  
-  Cambridge | Apr. 2024 – Present
+  Cambridge | Apr. 2024 – Present  
   Project: "Improving the quality of global and ligand-centric features in cryo-EM maps"
 
 **National Center for Biotechnology (CNB-CSIC)**
