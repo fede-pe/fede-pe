@@ -3,7 +3,7 @@ layout: default
 title: "Federico P. de Isidro Gómez"
 ---
 
-Helo! I am Fede, a scientist dedicated to applying engineering solutions to the fields of biology and health. My particular interests lie in image processing, data analysis, and tackling challenging problems in general. My expertise is focused on structural biology, where I have extensive experience in algorithm development for cryo-electron microscopy, culminating in a PhD in cryo-electron tomography from the Spanish National Center for Biotechnology (CNB-CSIC). Currently, I am a postdoctoral researcher based in Cambridge at Astex Pharmaceuticals, where I am pushing the detectability limits of cryo-electron microscopy.
+Hola! I am Fede, a scientist dedicated to applying engineering solutions to the fields of biology and health. My particular interests lie in image processing, data analysis, and tackling challenging problems in general. My expertise is focused on structural biology, where I have extensive experience in algorithm development for cryo-electron microscopy, culminating in a PhD in cryo-electron tomography from the Spanish National Center for Biotechnology (CNB-CSIC). Currently, I am a postdoctoral researcher based in Cambridge at Astex Pharmaceuticals, where I am pushing the detectability limits of cryo-electron microscopy.
 
 I am eager to apply my knowledge to new problems in structural biology and explore other fields that can benefit from improved data processing. I am passionate about collaborating with other scientists to address interesting problems for the community.
 
@@ -79,7 +79,7 @@ Academic exchange
 
 ### Publications in Books
 1. C.O.S. Sorzano, A. Jiménez-Moreno, D. Maluenda, E. Ramírez-Aportela, M. Martínez, A. Cuervo, R. Melero, P. Conesa, R. Sánchez-García, D. Strelak, J. Filipovic, E. Fernández-Giménez, **F. P. de Isidro-Gómez**, D. Herreros, P. Conesa, L. del Caño, Y. Fonseca, J. Jiménez de la Morena, J.R. Macías, P. Losada, R. Marabini, J.M. Carazo, [Image processing in cryo-electron microscopy of single particles: the power of combining methods](https://doi.org/10.1007/978-1-0716-1406-8_13), in Structural Proteomics: High-Throughput Methods, pp. 257–289, Springer, 2021. ISBN:978-1-0716-1406-8.
-2. **F.P. de Isidro-Gómez**,  J. L. Vilas, E. Fernández-Giménez, O.L.  Zarrabeitia, D. Marchán, M. Iceta, D. Herreros, P. Conesa, Y.C. Fonseca, J. Jiménez de la Morena, A. Cuervo, B. Rodríguez-de-Francisco, P. Losana, J.M. Carazo, C.O.S. Sorzano, Validation methods in cryo-electron tomography. Book chapter from: Hanein, D. and Volkmann, N. Cryo-electron tomography: A Journey from Sample Preparation to Data Mining. Elsevier, 2025. ISBN: 9780443188299.
+2. **F.P. de Isidro-Gómez**,  J. L. Vilas, E. Fernández-Giménez, O.L.  Zarrabeitia, D. Marchán, M. Iceta, D. Herreros, P. Conesa, Y.C. Fonseca, J. Jiménez de la Morena, A. Cuervo, B. Rodríguez-de-Francisco, P. Losana, J.M. Carazo, C.O.S. Sorzano, Validation methods in cryo-electron tomography. Book chapter from: Hanein, D. and Volkmann, N. [Cryo-electron tomography: A Journey from Sample Preparation to Data Mining](https://doi.org/10.1016/C2021-0-02831-5). Elsevier, 2025. ISBN: 9780443188299.
 
 
 ### Conference Contributions
