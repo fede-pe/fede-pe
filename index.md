@@ -53,11 +53,11 @@ Intern: Hospitales de Madrid (HM)
 Bachelor Thesis: "Automatic speech recognition using Hidden Markov Models"
 
 **Bachelor in Bioengineering** | University of California San Diego (UCSD)  
-Madrid | Sep. 2016 – Jun. 2017  
+San Diego, California, United States of America  | Sep. 2016 – Jun. 2017  
 Academic exchange
 
 **Bachelor in Computer science** | University of California San Diego (UCSD)  
-Madrid | Sep. 2016 – Jun. 2017  
+San Diego, California, United States of America  | Sep. 2016 – Jun. 2017  
 Academic exchange
 
 
