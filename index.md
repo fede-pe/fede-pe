@@ -75,6 +75,7 @@ Academic exchange
 11. P. Conesa, Y. C. Fonseca, J. J. de la Morena, G. Sharov, J. M. de la Rosa-Trevin, A. Cuervo, A. G. Mena, B. R. de Francisco, D. Del Hoyo, D. Herreros, D. Marchan, D. Strelak, E. Fernández-Giménez, E. Ramírez-Aportela, **F. P. de Isidro-Gómez**, G. Sharov, I. Sánchez, J. Krieger, J. Jiménez de la Morena, J.L. Vilas, J.M. de la Rosa-Trevín, L. del Caño, M. Gragera, M. Iceta, M. Martínez, P. Losana, R. Melero, Y.C. Fonseca, R. Marabini, J.M. Carazo, C.O.S. Sorzano, [Scipion3: A workflow engine for cryo-electron microscopy image processing and structural biology](https://doi.org/10.1017/S2633903X23000132), Biological Imaging, vol. 3, p. e13, 2023.
 12. **F. P. de Isidro-Gómez**, J.L. Vilas, P. Losana, J.M. Carazo, and C.O.S. Sorzano, [A deep learning approach to the automatic detection of alignment errors in cryo-electron tomographic reconstructions](https://doi.org/10.1016/j.jsb.2023.108056), Journal of Structural Biology, vol. 216, no. 1, p. 108056, 2024.
 13. **F. P. de Isidro-Gómez**, J.L. Vilas, J.M. Carazo, and C.O.S. Sorzano, [Automatic detection of alignment errors in cryo-electron tomography](https://doi.org/10.1016/j.jsb.2024.108153), Journal of Structural Biology, vol. 217, no. 1, p. 108153, 2025.
+14. **F. P. de Isidro-Gómez**, C.O.S. Sorzano, J.M. Carazo, and M. Saur. [Astex-Faro: improving detection of ligand binding in cryo-EM maps through statistical baseline analysis](https://doi.org/10.64898/2026.11.03.763890). bioRxiv, 2026-11, 2026.
 
 
 ### Publications in Books
